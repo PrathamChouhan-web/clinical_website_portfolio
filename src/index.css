@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-charcoal: #0B0E12;
+  --color-brand-neon: #1AFF4A;
+  --color-brand-gold: #D4AF37;
+  --color-brand-surface: #F8F9FF;
+  
+  --shadow-ambient: 0px 24px 48px rgba(11, 14, 18, 0.06);
+}
+
+@layer base {
+  body {
+    @apply bg-brand-surface text-brand-charcoal font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-xl border-b border-brand-charcoal/5;
+  }
+  
+  .text-display-lg {
+    @apply text-5xl md:text-7xl font-black tracking-tighter leading-[1.1];
+  }
+  
+  .text-display-md {
+    @apply text-4xl md:text-5xl font-black tracking-tighter leading-tight;
+  }
+  
+  .btn-primary {
+    @apply bg-brand-neon text-brand-charcoal font-bold px-8 py-4 rounded-full transition-all hover:scale-105 active:scale-95 shadow-lg shadow-brand-neon/20 flex items-center justify-center gap-2;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-brand-charcoal/10 text-brand-charcoal font-bold px-8 py-4 rounded-full transition-all hover:bg-brand-charcoal/5 active:scale-95 flex items-center justify-center gap-2;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');

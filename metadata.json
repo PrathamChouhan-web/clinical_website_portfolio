@@ -1,0 +1,7 @@
+{
+  "name": "Clinical Precision",
+  "description": "High-performance agency website for healthcare professionals, focusing on modern web design and patient acquisition.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
